@@ -1,7 +1,8 @@
 # Public Release Checklist
 
-Use before publishing this repository publicly. Nothing here has been executed as a
-publish action — the release copy is prepared, **not** committed, pushed or deployed.
+Pre-publication checklist used for the initial release, now published at
+**https://github.com/lazyarjun2005-rgb/Customer-Intelligence**. Retain it as a reusable
+checklist for future releases.
 
 ## A. Decisions required first
 
@@ -17,8 +18,8 @@ publish action — the release copy is prepared, **not** committed, pushed or de
 
 ## B. Repository hygiene
 
-- [ ] Fresh Git history only (no inherited history). Verify:
-      `git log --oneline` shows **no commits** yet, and there is **no `origin` remote**.
+- [ ] Git history is the intended fresh history (no inherited commits), and `origin`
+      points only to the intended repository.
 - [ ] No dataset: `git status` shows no `data/`, `warehouse/`, `*.duckdb`, `*.parquet`.
 - [ ] No model binaries: no `models/`, `*.joblib`.
 - [ ] No environment/credentials: no `.venv/`, `.env`, `kaggle.json`, `*.pem`.
@@ -27,8 +28,8 @@ publish action — the release copy is prepared, **not** committed, pushed or de
 ## C. Verification commands (run in the release directory)
 
 ```bash
-# 1) no inherited history, no remote
-git log --oneline 2>&1 | head
+# 1) intended history only, expected remote
+git log --oneline | head
 git remote -v
 
 # 2) nothing sensitive is even present on disk
@@ -59,7 +60,10 @@ data, warehouse and model artifacts present: **138 passed**.
 - [ ] `docs/PUBLIC_RELEASE_MANIFEST.md` counts match the tree (`find . -type f` → 89).
 - [ ] `docs/LICENSING_REVIEW.md` reflects the shipped tree (starter files excluded).
 
-## E. Publish (when A–D are satisfied)
+## E. Publish (executed for the initial release)
+
+**Initial release:** https://github.com/lazyarjun2005-rgb/Customer-Intelligence
+(commit `7813693`, 2026-12-13).
 
 - [ ] Create a **new** public repository (do **not** push to the upstream `origin`).
 - [ ] `git add` the intended files and commit with a clear message.
@@ -67,5 +71,5 @@ data, warehouse and model artifacts present: **138 passed**.
       (`docs/SCREENSHOT_GUIDE.md`).
 - [ ] Confirm the pushed tree equals this release copy (no stray local files).
 
-> Reminder: this preparation step intentionally left the repository **uncommitted** with
-> **no remote**. Do not `git push` until the decisions in section A are made.
+> The initial release is published. For future changes, use normal commits and pushes;
+> never force push or overwrite the remote.

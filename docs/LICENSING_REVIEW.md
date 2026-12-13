@@ -4,10 +4,10 @@
 published, so a public release can be made without violating dataset or source-code
 rights. **This is an audit — no licence has been added to the project.**
 
-> ⚠️ **Decision needed before publishing.** The starter repository publishes **no
-> LICENSE**, and the dataset has **no formal licence**. Absence of a licence means
-> *all rights reserved* by default — it is **not** permission to redistribute.
-> Resolve the items in §3 and §6 before making the repository public.
+> ⚠️ **Licensing status.** The starter repository publishes **no LICENSE**, and the
+> dataset has **no formal licence**. Absence of a licence means *all rights reserved*
+> by default — it is **not** permission to redistribute. The starter files are excluded
+> from this public copy; no project licence has been chosen.
 
 > **Public-release status:** this copy applies **option 2** — the three starter files are
 > **excluded** (see `docs/PUBLIC_RELEASE_MANIFEST.md`). The dataset and model binaries are
@@ -117,7 +117,7 @@ of a synthetic dataset).
 **Never release:** the dataset itself (raw/Parquet/DuckDB), trained model binaries, and
 `.venv`.
 
-## 7. Options (choose before publishing)
+## 7. Licensing options (option 2 applied here)
 
 1. **Obtain permission** from the starter author (Pratham Khare) for the three starter
    files, and keep them with clear attribution.

@@ -229,7 +229,7 @@ models/ (gitignored)   data/ (raw/parquet gitignored)
 - **No `events` table** in the local mirror — web-behaviour analysis is out of scope.
 - **Known data artefacts** — timestamp inversions in `order_items`; country encoding
   variants (e.g. `España`/`Spain`) preserved rather than merged.
-- **No project licence yet** — review `docs/LICENSING_REVIEW.md` before publishing.
+- **No project licence yet** — review `docs/LICENSING_REVIEW.md` before reuse or redistribution.
 
 ---
 

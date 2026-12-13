@@ -1,9 +1,9 @@
 # Public Release Manifest
 
-Inventory and ownership record for the **clean release copy** prepared for a public
-GitHub release. This directory is a separate copy; the original working project was **not**
-modified. **No dataset rows, trained model artifacts, credentials or inherited Git history
-are included.**
+Inventory and ownership record for the **clean release copy** published at
+**https://github.com/lazyarjun2005-rgb/Customer-Intelligence** on 2026-12-13. This directory
+is a separate copy; the original working project was **not** modified. **No dataset rows,
+trained model artifacts, credentials or inherited Git history are included.**
 
 > Counts below include this manifest: **89 files** on disk (excluding `.git/`).
 
@@ -68,7 +68,7 @@ The `ml/` and `docs/legacy/` directories are therefore **absent** from this copy
 
 The original `.git/` (inherited history), `.venv/`, `__pycache__/`, `.pytest_cache/`, and
 credential patterns (`.env`, `*.pem`, `*.key`, `kaggle.json`). The release copy has its
-**own fresh `.git/`** with no commits and no remote.
+**own fresh `.git/`**; inherited history was not copied.
 
 **Named excluded files:** 3 starter files + 16 data/artifact files + 2 internal documents
 = **21** (plus environments and caches). None are present on disk in this copy.
@@ -163,8 +163,10 @@ never redistributed.
 
 | Check | Result |
 |---|---|
-| Git history | Fresh repository; **0 commits**, **no remote**, no inherited history |
-| Tracked files | 0 (nothing committed) |
+| Git history | Fresh root commit `7813693` on `main`; no inherited history |
+| Remote | `origin` → `https://github.com/lazyarjun2005-rgb/Customer-Intelligence.git` |
+| Tracked files | **89** (initial public release) |
+| Working tree | Clean; `main` tracks `origin/main` |
 | Dataset / warehouse / models / `.venv` | Absent from the copy |
 | Binaries / credentials | None found |
 | File count | **89** (including this manifest) |
@@ -173,4 +175,5 @@ never redistributed.
 | Tests with temporary local fixtures | **138 passed** |
 | Caches / bytecode | None left in the copy |
 
-Nothing was committed, pushed, published or deployed in this preparation step.
+Publication completed: the initial commit was pushed to the public repository; no force
+push was used.
