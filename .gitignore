@@ -1,0 +1,57 @@
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+build/
+dist/
+.venv/
+venv/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------------------
+# Data — NEVER commit datasets or derived data (see docs/LICENSING_REVIEW.md)
+# theLook eCommerce has no formal redistribution licence; keep it local only.
+# ---------------------------------------------------------------------------
+data/raw/
+data/parquet/
+warehouse/
+*.duckdb
+*.duckdb.wal
+*.parquet
+
+# ---------------------------------------------------------------------------
+# Generated artefacts
+# ---------------------------------------------------------------------------
+# Trained model binaries are large and environment-specific -> never commit.
+models/
+*.joblib
+*.pkl
+# reports/ holds small Markdown deliverables and IS tracked.
+*.log
+
+# ---------------------------------------------------------------------------
+# Secrets / credentials — never commit
+# ---------------------------------------------------------------------------
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+service-account*.json
+kaggle.json
+
+# ---------------------------------------------------------------------------
+# OS / editor
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

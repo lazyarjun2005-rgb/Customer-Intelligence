@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "customer-intelligence"
+version = "0.2.0"
+description = "Customer Intelligence -- modular customer analytics, segmentation and churn platform (theLook eCommerce)."
+readme = "README.md"
+requires-python = ">=3.11"
+# No project licence has been chosen yet. See README and docs/LICENSING_REVIEW.md.
+authors = [
+    { name = "Customer Intelligence project" },
+]
+# Runtime versions are pinned in requirements.txt; keep these compatible with it.
+dependencies = [
+    "duckdb==1.5.6",
+    "pandas==3.1.2",
+    "numpy==2.5.5",
+    "pyarrow==26.0.1",
+    "scikit-learn==1.10.0",
+    "streamlit==1.68.0",
+    "plotly==7.2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.2.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ci"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
